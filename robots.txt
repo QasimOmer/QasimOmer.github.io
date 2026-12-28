@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qasimomer.github.io/sitemap.xml
